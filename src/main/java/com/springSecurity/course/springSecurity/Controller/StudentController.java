@@ -25,7 +25,7 @@ public class StudentController {
         return studentList;
     }
 
-    @GetMapping("/csrf-token")
+    @GetMapping("/csrfToken")
     public CsrfToken getCsrfToken(HttpServletRequest request){
         return (CsrfToken) request.getAttribute("_csrf");
     }
