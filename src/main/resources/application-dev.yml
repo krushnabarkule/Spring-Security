@@ -1,0 +1,23 @@
+server:
+  port: 8080
+#  servlet:
+#    context-path: /journal
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+    shutdown:
+      enabled: true
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Test
+    username: postgres
+    password: Krushna*4831
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    defer-datasource-initialization: true
